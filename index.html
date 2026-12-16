@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日常小店 · 咖啡豆专门店</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="shop.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#" class="brand">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="20" fill="currentColor"/>
+          <path d="M7 22h26M9 26h22M13 30h14" stroke="#fff8ea" stroke-width="2.2"/>
+          <path d="M9 19a11 11 0 0 1 22 0" fill="#ffad61"/>
+        </svg>
+        <span>日常小店<small>DAILY ROAST</small></span>
+      </a>
+      <button id="open-cart" class="primary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3"/>
+        </svg>
+        购物车 <span id="count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <b>DAILY ROAST &nbsp; / &nbsp; 01</b>
+        <h1>今天，喝点好的。</h1>
+        <p>从清亮的柑橘到浓郁的黑巧，挑一包喜欢的咖啡豆。</p>
+        <a href="#shop" class="primary">选购咖啡豆 &nbsp; ↓</a>
+      </div>
+      <div id="feature" aria-hidden="true"></div>
+    </section>
+    <section id="shop">
+      <div class="bar">
+        <h2>精选咖啡豆</h2>
+        <label class="search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+          </svg>
+          <input type="search" id="search" placeholder="搜索产地、名称或风味" aria-label="搜索产地、名称或风味">
+        </label>
+      </div>
+      <div id="filters" role="group" aria-label="按烘焙程度筛选"></div>
+      <div id="products"></div>
+      <noscript>请启用 JavaScript 以浏览商品。</noscript>
+    </section>
+  </main>
+  <footer class="wrap">日常小店 &nbsp; / &nbsp; 演示商店，仅供体验，不收款、不发货。</footer>
+  <dialog aria-labelledby="title">
+    <div class="bar">
+      <h2 id="title">购物车</h2>
+      <button id="close" aria-label="关闭">×</button>
+    </div>
+    <div id="items"></div>
+    <div id="summary"></div>
+  </dialog>
+  <div role="status" id="notice"></div>
+</body>
+</html>
